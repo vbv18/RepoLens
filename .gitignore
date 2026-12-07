@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+.codemap/
+evals/results/
+requests/
+.env.local
